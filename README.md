@@ -54,8 +54,9 @@ If your API runs on another port, copy `frontend/.env.example` to `frontend/.env
 | Formatting | `dotnet format Starter.slnx --verify-no-changes` | `npm run format:check` |
 | Lint | (compiler warnings) | `npm run lint` |
 
-Right now **nothing runs these checks automatically**. Making GitHub do that on every Pull Request is the
-first exercise of the course.
+
+Every Pull Request runs these checks automatically with GitHub Actions (`.github/workflows/ci.yml`).
+A PR can only be merged into `main` when the `ci-ok` check is green and a code owner has approved it.
 
 ## Endpoints
 
